@@ -169,6 +169,8 @@ $$
 
 ## 参考的重要资料
 
+1. 课程项目《CacheLab 2026》README：实验要求和寄存器分块思路。  
+   <https://github.com/RUCICS2026/cachelab2026>
 1. DeepSeek v4.1 flash
 2. Kimi K3.1 Pro
 3. ChatGPT 6.2 Sol
